@@ -10,7 +10,7 @@ Please report any vulnerabilities
 [directly to F5](https://www.f5.com/services/support/report-a-vulnerability).
 
 ### Vulnerability Disclosure and Fix Process
-
+  
 The nginx team expects that all suspected vulnerabilities be reported
 privately via the
 [Reporting a Vulnerability](SECURITY.md#reporting-a-vulnerability) guidelines.
